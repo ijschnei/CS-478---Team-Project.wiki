@@ -3,5 +3,10 @@ The team is aiming to create an app to build an event organizing system for ever
 
 # Techniques:
 
+## App Details:
+The event planner, Feier, aims to employ user-to user messaging in order to optimize the communication for specific events within their area through the app's filters. The system will utilize email verification for user profile creation, and a database will be created and maintained that tracks user details, event details, and action details (changes made to profiles, changes made to events, etc, information only available to admins).
+
+Tools:
+The system will be created in the Visual Studio 2022 IDE using [ASP.NET](http://asp.net/) for the back-end framework, while CSS, HTML, and JavaScript will be used for front-end development. MS SQL will be used to maintain the systems database. Unit tests will most likely be done using Nunit.
 
 # Risks:
