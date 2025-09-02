@@ -10,3 +10,4 @@ The event planner, Feier, aims to employ user-to user messaging in order to opti
 The system will be created in the Visual Studio 2022 IDE using [ASP.NET](http://asp.net/) for the back-end framework, while CSS, HTML, and JavaScript will be used for front-end development. MS SQL will be used to maintain the systems database. Unit tests will be done using Nunit.
 
 # Risks:
+The primary risks in the creation of this software are issues arising from errors in database relationships or incorrect SQL syntax. Our members not experience in creating a event planner or similar programs before.
