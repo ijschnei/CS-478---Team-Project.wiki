@@ -11,3 +11,6 @@ The system will be created in the Visual Studio 2022 IDE using [ASP.NET](http://
 
 # Risks:
 The primary risks in the creation of this software are issues arising from errors in database relationships or incorrect SQL syntax. Our members not experience in creating a event planner or similar programs before.
+
+# Feasibility:
+All software components utilized in this project, including ASP.NET framework, Visual Studio 2022 IDE, MS SQL database, and NUnit testing framework, are freely accessible and provide extensive documentation and community support. Our team is experienced with these software platforms and programming languages, ensuring efficient implementation without significant learning curves.
