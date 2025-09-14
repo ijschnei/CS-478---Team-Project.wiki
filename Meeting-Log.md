@@ -28,3 +28,18 @@
 		Finishing slides, brainstorming functionality of event application
 	What do we plan to do next?
 		Upload first working vers with models and context db to Github repo for collaboration
+
+# 9/11/25
+## Absences:
+	None
+
+## Duration:
+	2:17 - 3:15
+
+## Meeting Summary:
+	What have we done?
+		Finalized project slides, brainstorming the design and navigation of the application
+	What are we working on?
+		Designing rough page layouts and navigation concepts for the application
+	What do we plan to do next?
+		Log in page and navigation design, design documentation 
