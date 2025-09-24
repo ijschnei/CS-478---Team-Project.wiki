@@ -43,3 +43,18 @@
 		Designing rough page layouts and navigation concepts for the application
 	What do we plan to do next?
 		Log in page and navigation design, design documentation 
+
+# 9/18/25
+## Absences:
+	Isaac
+
+## Duration:
+	2:15 - 3:15
+
+## Meeting Summary:
+	What have we done?
+		Worked on backend and started on UML.
+	What are we working on?
+		Working on backend and on UML.
+	What do we plan to do next?
+		Continue to work on backend, UML, and start on the UserStory.
