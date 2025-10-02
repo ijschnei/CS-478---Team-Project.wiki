@@ -58,3 +58,18 @@
 		Working on backend and on UML.
 	What do we plan to do next?
 		Continue to work on backend, UML, and start on the UserStory.
+
+# 9/25/25
+## Absences:
+	None
+
+## Duration:
+	2:15pm - 2:55pm
+
+## Discussion:
+	What have we done?
+		We have discussed sprints, ai chat bots, finalized controllers, and basic designs (homepage, logo, and chatbot icon). Our team plans to use creatly for our UML.
+	What are we working on?
+		Looking at more API for AI chat bot.
+	What do we plan to do next?
+		Have UML finished by next wednesday.
