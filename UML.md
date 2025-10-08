@@ -2,7 +2,7 @@
 
 This diagram shows both the high-level component design and the detailed class relationships for our **Event Planner Project: Feier**.
 
-<img width="4246" height="4716" alt="Feier UML" src="https://github.com/user-attachments/assets/343e1c29-61df-40a9-b94e-36eec22176fd" />
+<img alt="Feier UML" src="https://github.com/user-attachments/assets/343e1c29-61df-40a9-b94e-36eec22176fd" />
 
 ## Class Diagram Information:
 
