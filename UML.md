@@ -18,7 +18,7 @@ This sections explains how the main components of the Event Planner system inter
 - **Event:** Represents events created by users, includes details like title, date, and location.
 - **EventAttendee:** Links users and events; tracks RSVP status.
 - **EventService:** Handles business logic for event creation, updates, and deletion.
-- **UpdateRSVPDTO:** Transfers RSVP data between backend and frontend.
+- **UpdateRSVP(DTO):** Transfers RSVP data between backend and frontend.
 
 ## Component Diagram:
 
