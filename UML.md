@@ -12,13 +12,22 @@ This sections explains how the main components of the Event Planner system inter
 - **Repositories / Data Context:** handle persistence in the SQL Server database.
 - **DTOs:** are used for transferring data between layers (e.g., from controller to frontend).
 - **Views (HTML/CSS):** display the data to users and interact with controllers through Razor or API calls.
-
-### 5 Main UML Classes:
-- **UserProfile (Users):** Stores user info such as email, name, and preferences.
-- **Event:** Represents events created by users, includes details like title, date, and location.
-- **EventAttendee:** Links users and events; tracks RSVP status.
-- **EventService:** Handles business logic for event creation, updates, and deletion.
-- **UpdateRSVP(DTO):** Transfers RSVP data between backend and frontend.
+- **Models:** the core building blocks of the app — they represent your data and how everything connects.
+- **User / IdentityUser:** holds account and login info for each person.
+- **UserProfile:** stores extra details like display name, bio, and social links.
+- **Event:** the main model that represents each event’s details — name, date, time, description, and more.
+- **EventAttendees:** keeps track of who’s attending which event and their RSVP status.
+- **EventCategory & Mapping:** organizes events by type (like Music, Sports, etc.) and connects them to multiple categories.
+- **EventTheme:** adds a design or style theme to events (colors, images, etc.).
+- **EventCustomFields:** lets users add their own custom questions or fields for each event.
+- **Messages:** allows users to send messages to each other, especially related to events.
+- **Database Context:** the bridge between the code and the SQL database — it stores and retrieves all the models and their relationships.
+- **Interfaces:** define what each service should do (like how to handle events or messages), helping keep the project organized and consistent.
+- **Helpers / Utilities:** handle small but important tasks like file uploads, formatting dates, or cleaning up data.
+- **Authentication & Authorization:** manages logins, registrations, and permissions so users can securely access their accounts.
+- **ViewModels:** combine multiple pieces of data into one package that’s easier to show on a webpage (like event details or dashboards).
+- **Validation:** checks user input to make sure it’s correct and complete before saving (like required fields or valid emails).
+- **Logging & Error Handling:** keeps track of errors or important actions so developers can fix problems and monitor what’s happening behind the scenes.
 
 ## Component Diagram:
 
