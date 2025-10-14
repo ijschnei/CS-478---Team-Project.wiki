@@ -72,4 +72,34 @@
 	What are we working on?
 		Looking at more API for AI chat bot.
 	What do we plan to do next?
-		Have UML finished by next wednesday.
+		Have UML finished by next Wednesday.
+
+# 10/2/255
+## Absences:
+	None
+
+## Duration:
+	2:05pm - 3:00pm
+
+## Discussion:
+	What have we done?
+		Finished pushing C# code and created a basic ai chatbot.
+	What are we working on?
+		Sharpening the ai chatbot to connect to nearby venues and using bootstrap for the design of the program.
+	What do we plan to do next?
+		Design pages with the controllers through bootstrap. Finalizing user registrations.
+
+# 10/9/255
+## Absences:
+	None
+
+## Duration:
+	2:05pm - 3:05pm
+
+## Discussion:
+	What have we done?
+		Completed the user view files as well as the UML and component diagrams.
+	What are we working on?
+		Sharpening the ai chatbot to connect to nearby venues and using bootstrap for the design of the program.
+	What do we plan to do next?
+		Distribute the user stories evenly among the group.
