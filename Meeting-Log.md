@@ -103,3 +103,18 @@
 		Sharpening the ai chatbot to connect to nearby venues and using bootstrap for the design of the program.
 	What do we plan to do next?
 		Distribute the user stories evenly among the group.
+
+# 10/16/255
+## Absences:
+	None
+
+## Duration:
+	2:15pm - 3:45pm
+
+## Discussion:
+	What have we done?
+		Divided up 4 of our UserStories between Fowler and Dinh. Connected css and html to the layout page.
+	What are we working on?
+		Polishing the connection between css and html. Working on the 4 UserStories previously stated.
+	What do we plan to do next?
+		Creating a synthetic data for the AI chatbot to use as a baseline for connecting to event plazas/locations with timeslots.
