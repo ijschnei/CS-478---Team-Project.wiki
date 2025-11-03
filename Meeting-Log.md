@@ -74,7 +74,7 @@
 	What do we plan to do next?
 		Have UML finished by next Wednesday.
 
-# 10/2/255
+# 10/2/25
 ## Absences:
 	None
 
@@ -89,7 +89,7 @@
 	What do we plan to do next?
 		Design pages with the controllers through bootstrap. Finalizing user registrations.
 
-# 10/9/255
+# 10/9/25
 ## Absences:
 	None
 
@@ -104,7 +104,7 @@
 	What do we plan to do next?
 		Distribute the user stories evenly among the group.
 
-# 10/16/255
+# 10/16/25
 ## Absences:
 	None
 
@@ -118,3 +118,33 @@
 		Polishing the connection between css and html. Working on the 4 UserStories previously stated.
 	What do we plan to do next?
 		Creating a synthetic data for the AI chatbot to use as a baseline for connecting to event plazas/locations with timeslots.
+
+# 10/23/25
+## Absences:
+	None
+
+## Duration:
+	2:15pm - 3:15pm
+
+## Discussion:
+	What have we done?
+		Basic event page working as well as creating group chats.
+	What are we working on?
+		Event page, calendar connection, about us page.
+	What do we plan to do next?
+		Creating a synthetic data for the AI chatbot to use as a baseline for connecting to event plazas/locations with timeslots.
+
+# 10/16/255
+## Absences:
+	None
+
+## Duration:
+	2:15pm - 3:35pm
+
+## Discussion:
+	What have we done?
+		Connect all branches to each other.
+	What are we working on?
+		Finalizing separate code and making edits to the contacts page.
+	What do we plan to do next?
+		Prepare for Demo day.
