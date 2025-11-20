@@ -134,7 +134,7 @@
 	What do we plan to do next?
 		Creating a synthetic data for the AI chatbot to use as a baseline for connecting to event plazas/locations with timeslots.
 
-# 10/16/255
+# 10/30/255
 ## Absences:
 	None
 
@@ -148,3 +148,48 @@
 		Finalizing separate code and making edits to the contacts page.
 	What do we plan to do next?
 		Prepare for Demo day.
+
+# 11/06/255
+## Absences:
+	None
+
+## Duration:
+	2:15pm - 3:35pm
+
+## Discussion:
+	What have we done?
+		Connected branches to the master to create a starting point for phase 2.
+	What are we working on?
+		Setting up a server to run the code in, synthetic data, fixing the upload image from stopping the code entirely, 
+	What do we plan to do next?
+		Edit AI chatbot, implement CSS templates, connect to Azure server, and edit maps located on the event pages.
+
+# 11/13/255
+## Absences:
+	None
+
+## Duration:
+	2:15pm - 3:15pm
+
+## Discussion:
+	What have we done?
+		Branched from the master’s branch to work on particular code individually.
+	What are we working on?
+		Uploading images to have presets for banners and profile pictures, editing the CSS templates to apply to the event pages, looking into map api’s, and setting up a new section in the “create events” page to show available timeslots from event plazas.
+	What do we plan to do next?
+		Finish the remaining issues from our github repository.
+
+# 11/20/255
+## Absences:
+	None
+
+## Duration:
+	2:45pm - 3:45pm
+
+## Discussion:
+	What have we done?
+		Uploaded images for presets as profile pictures, finalized map link/look, uploaded synthetic data into the program, added categories, and implemented search engines.
+	What are we working on?
+		Updating the AI Chatbot to utilize the server as a crawling source.
+	What do we plan to do next?
+		
