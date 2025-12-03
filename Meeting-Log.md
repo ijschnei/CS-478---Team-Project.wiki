@@ -192,4 +192,19 @@
 	What are we working on?
 		Updating the AI Chatbot to utilize the server as a crawling source.
 	What do we plan to do next?
-		
+		Finish the remaining bugs and meet again before the presentation.
+
+# 12/1/255
+## Absences:
+	None
+
+## Duration:
+	4:00pm - 4:45pm
+
+## Discussion:
+	What have we done?
+		Pushed our finalized branches to the main, looked over slides, and talked about what we’ll focus on during our presentation.
+	What are we working on?
+		AI Chatbot and alerting admins if anyone does anything that isn’t allowed.
+	What do we plan to do next?
+		Present.
